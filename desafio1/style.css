@@ -1,0 +1,32 @@
+header h1 {
+    font-size: 2.8125rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+p {
+    font-size: 1.125rem;
+}
+
+header a {
+    color: #c44105;
+}
+
+#caracteristicas ul li {
+    color: #035276;
+    font-style: italic;
+}
+
+header span {
+    color: #0588c4;
+}
+
+strong, b, em, i {
+    color: #0588c4;
+} 
